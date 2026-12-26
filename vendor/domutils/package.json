@@ -1,0 +1,18 @@
+{
+  "name": "domutils",
+  "version": "4.1.2",
+  "private": true,
+  "description": "domutils 4, with the helpers that cheerio 1.2 still expects from domutils 3",
+  "license": "BSD-2-Clause",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "dependencies": {
+    "domhandler": "^5.0.3",
+    "domutils-4": "npm:domutils@^4.1.2"
+  }
+}
