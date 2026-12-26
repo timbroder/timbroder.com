@@ -54,6 +54,9 @@
     "yaml": "^2.9.1"
   },
   "overrides": {
-    "domutils": "$domutils"
+    "domutils": "$domutils",
+    "css-what": "^8.1.0",
+    "parse5": "^8.1.1",
+    "postcss-selector-parser": "^6.1.6"
   }
 }
